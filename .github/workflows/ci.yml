@@ -24,4 +24,8 @@ jobs:
       - run: .venv/bin/python -m ruff check python && PYTHONPATH=python .venv/bin/python -m pytest -q python/tests
       - run: make reproduce
       - run: docker build -t graphstream-ci .
-      - run: docker run --rm -v "$PWD/results/synthetic:/sample" graphstream-ci features --input /sample/flows_clean.csv --out /sample/container.csv && diff results/stage2/synthetic_features.csv results/synthetic/container.csv
+      - run: |
+          docker run --rm --network none --read-only --user "$(id -u):$(id -g)" \
+            -v "$PWD/results/synthetic:/sample" graphstream-ci \
+            features --input /sample/flows_clean.csv --out /sample/container.csv
+          diff results/stage2/synthetic_features.csv results/synthetic/container.csv
