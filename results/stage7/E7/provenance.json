@@ -1,0 +1,19 @@
+{
+  "commit": "406b9eedd2dc546ff2061663167f9802f3abd310",
+  "config": {
+    "methods": [
+      "stat",
+      "rules",
+      "hst",
+      "xgboost",
+      "graphsage"
+    ],
+    "seed": 17
+  },
+  "os": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+  "cpu": "13th Gen Intel(R) Core(TM) i5-13420H",
+  "python": "3.12.16",
+  "go": "go version go1.26.9 linux/amd64",
+  "gomaxprocs": "4",
+  "ram": "MemTotal:       15281056 kB"
+}

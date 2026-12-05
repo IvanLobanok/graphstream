@@ -1,0 +1,48 @@
+--- a/go/internal/parser/reader.go
++++ b/go/internal/parser/reader.go
+@@ -20,6 +20,7 @@
+ const schema = "ts_ms,src,dst,sport,dport,proto,duration_us,fwd_pkts,bwd_pkts,fwd_bytes,bwd_bytes,syn_flag,rst_flag,ack_flag,failed,label_bin,attack_type,day"
+ 
+ type Reader struct {
++	day            string
+ 	source         *bufio.Reader
+ 	raw            bytes.Reader
+ 	csv            *csv.Reader
+@@ -67,10 +68,11 @@
+ // contain no embedded newlines. A blank line is a rejected record, not EOF.
+ func (r *Reader) read() ([]string, error) {
+ 	line, err := r.source.ReadSlice('\n')
+-	if errors.Is(err,bufio.ErrBufferFull) {
+-		prefix:=bytes.Clone(line)
+-		tail,readErr:=r.source.ReadBytes('\n')
+-		line=append(prefix,tail...);err=readErr
++	if errors.Is(err, bufio.ErrBufferFull) {
++		prefix := bytes.Clone(line)
++		tail, readErr := r.source.ReadBytes('\n')
++		line = append(prefix, tail...)
++		err = readErr
+ 	}
+ 	if err != nil && (!errors.Is(err, io.EOF) || len(line) == 0) {
+ 		return nil, err
+@@ -144,8 +146,11 @@
+ 	if get(16) == "" {
+ 		return e, errors.New("empty attack_type")
+ 	}
+-	if _, err := time.Parse(time.DateOnly, get(17)); err != nil {
+-		return e, fmt.Errorf("day: %w", err)
++	if r.day == "" || get(17) != r.day {
++		if _, err := time.Parse(time.DateOnly, get(17)); err != nil {
++			return e, fmt.Errorf("day: %w", err)
++		}
++		r.day = strings.Clone(get(17))
+ 	}
+ 	e.Flow = event.Flow{TsMs: ts, Src: r.Hosts.Intern(get(1)), Dst: r.Hosts.Intern(get(2)),
+ 		Sport: uint16(nums[0]), Dport: uint16(nums[1]), Proto: uint8(nums[2]), DurationUs: nums[3],
+@@ -153,6 +158,6 @@
+ 		RstFlag: nums[9], AckFlag: nums[10], Failed: nums[11] == 1}
+ 	e.Label = uint8(nums[12])
+ 	e.AttackType = r.Attacks.Intern(get(16))
+-	e.Day = get(17)
++	e.Day = r.day
+ 	return e, nil
+ }

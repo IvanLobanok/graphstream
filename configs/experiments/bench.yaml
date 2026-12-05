@@ -1,0 +1,3 @@
+shards: [1, 2, 4, 8]
+repeats: 5
+gomaxprocs: 4

@@ -1,0 +1,110 @@
+{
+  "window_duplicates": {
+    "cross_split_rows": 290674,
+    "total": 693094,
+    "fraction": 0.4193861150147022,
+    "shared_hashes": 6184
+  },
+  "flow_duplicates": {
+    "cross_split_rows": 372451,
+    "total": 2830425,
+    "fraction": 0.13158836570479698,
+    "shared_hashes": 54874
+  },
+  "boundary_violations": [],
+  "test_hosts": 9227,
+  "seen_test_hosts": 7078,
+  "seen_fraction": 0.7670965644304758,
+  "gaps": [
+    {
+      "day": "2017-07-03",
+      "parts": [
+        "train",
+        "val"
+      ],
+      "between_starts_ms": 90000,
+      "event_overlap_ms": 0
+    },
+    {
+      "day": "2017-07-03",
+      "parts": [
+        "val",
+        "test"
+      ],
+      "between_starts_ms": 90000,
+      "event_overlap_ms": 0
+    },
+    {
+      "day": "2017-07-04",
+      "parts": [
+        "train",
+        "val"
+      ],
+      "between_starts_ms": 90000,
+      "event_overlap_ms": 0
+    },
+    {
+      "day": "2017-07-04",
+      "parts": [
+        "val",
+        "test"
+      ],
+      "between_starts_ms": 90000,
+      "event_overlap_ms": 0
+    },
+    {
+      "day": "2017-07-05",
+      "parts": [
+        "train",
+        "val"
+      ],
+      "between_starts_ms": 90000,
+      "event_overlap_ms": 0
+    },
+    {
+      "day": "2017-07-05",
+      "parts": [
+        "val",
+        "test"
+      ],
+      "between_starts_ms": 90000,
+      "event_overlap_ms": 0
+    },
+    {
+      "day": "2017-07-06",
+      "parts": [
+        "train",
+        "val"
+      ],
+      "between_starts_ms": 90000,
+      "event_overlap_ms": 0
+    },
+    {
+      "day": "2017-07-06",
+      "parts": [
+        "val",
+        "test"
+      ],
+      "between_starts_ms": 90000,
+      "event_overlap_ms": 0
+    },
+    {
+      "day": "2017-07-07",
+      "parts": [
+        "train",
+        "val"
+      ],
+      "between_starts_ms": 90000,
+      "event_overlap_ms": 0
+    },
+    {
+      "day": "2017-07-07",
+      "parts": [
+        "val",
+        "test"
+      ],
+      "between_starts_ms": 90000,
+      "event_overlap_ms": 0
+    }
+  ]
+}

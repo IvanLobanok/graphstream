@@ -1,0 +1,5 @@
+model: xgboost
+seeds: [17, 18, 19, 20, 21]
+splits: [within_day_chrono, random_diagnostic]
+duplicates_retained: [false, true]
+forbidden_features: [false, true]

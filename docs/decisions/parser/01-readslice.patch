@@ -1,0 +1,16 @@
+--- a/go/internal/parser/reader.go
++++ b/go/internal/parser/reader.go
+@@ -66,7 +66,12 @@
+ // read isolates malformed quotes to one physical line. Canonical string fields
+ // contain no embedded newlines. A blank line is a rejected record, not EOF.
+ func (r *Reader) read() ([]string, error) {
+-	line, err := r.source.ReadBytes('\n')
++	line, err := r.source.ReadSlice('\n')
++	if errors.Is(err,bufio.ErrBufferFull) {
++		prefix:=bytes.Clone(line)
++		tail,readErr:=r.source.ReadBytes('\n')
++		line=append(prefix,tail...);err=readErr
++	}
+ 	if err != nil && (!errors.Is(err, io.EOF) || len(line) == 0) {
+ 		return nil, err
+ 	}

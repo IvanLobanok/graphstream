@@ -1,0 +1,5 @@
+detectors: [stat, rules, hst]
+models: [xgboost, graphsage]
+seeds: [17, 18, 19, 20, 21]
+window_ms: 60000
+step_ms: 30000

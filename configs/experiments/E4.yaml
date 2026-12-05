@@ -1,0 +1,4 @@
+detector: stat
+keep_every: [1, 2, 5]
+speeds: [1, 10, 100]
+excerpt_seconds: 90

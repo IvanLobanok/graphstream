@@ -1,0 +1,19 @@
+{
+  "dataset": "cicids2017",
+  "mode": "random_diagnostic",
+  "seed": 17,
+  "t0": 1499082958000,
+  "ratios": [
+    0.6,
+    0.2,
+    0.2
+  ],
+  "blocks": [],
+  "dedup": {
+    "rows_before": 3119345,
+    "rows_after": 2830425,
+    "exact_duplicates": 203,
+    "empty_records": 288602,
+    "negative_duration_or_volume": 115
+  }
+}

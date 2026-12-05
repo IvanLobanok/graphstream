@@ -1,0 +1,140 @@
+File: gs-parser.test
+Build ID: d230905dd0978ba49ecaa5a30f72cc660dcb347e
+Type: cpu
+Time: 2026-12-04 23:37:01 +03
+Duration: 2.96s, Total samples = 3.09s (104.24%)
+Showing nodes accounting for 2.91s, 94.17% of 3.09s total
+Dropped 58 nodes (cum <= 0.02s)
+      flat  flat%   sum%        cum   cum%
+     0.69s 22.33% 22.33%      1.69s 54.69%  encoding/csv.(*Reader).readRecord
+     0.48s 15.53% 37.86%      0.48s 15.53%  indexbytebody
+     0.17s  5.50% 43.37%      0.17s  5.50%  github.com/IvanLobanok/graphstream/internal/parser.(*Reader).decode.func1 (inline)
+     0.17s  5.50% 48.87%      0.17s  5.50%  internal/strconv.ParseUint
+     0.16s  5.18% 54.05%      0.90s 29.13%  github.com/IvanLobanok/graphstream/internal/parser.(*Reader).decode
+     0.13s  4.21% 58.25%      2.83s 91.59%  github.com/IvanLobanok/graphstream/internal/parser.(*Reader).Next
+     0.11s  3.56% 61.81%      0.11s  3.56%  internal/bytealg.IndexByte
+     0.11s  3.56% 65.37%      0.11s  3.56%  net/netip.parseIPv4Fields
+     0.10s  3.24% 68.61%      0.69s 22.33%  bytes.IndexByte (inline)
+     0.10s  3.24% 71.84%      0.42s 13.59%  bytes.IndexRune
+     0.08s  2.59% 74.43%      0.08s  2.59%  runtime.memmove
+     0.06s  1.94% 76.38%      0.06s  1.94%  aeshashbody
+     0.05s  1.62% 77.99%      0.22s  7.12%  bufio.(*Reader).ReadSlice
+     0.05s  1.62% 79.61%      0.21s  6.80%  strconv.ParseUint
+     0.04s  1.29% 80.91%      0.04s  1.29%  memeqbody
+     0.03s  0.97% 81.88%      0.03s  0.97%  net/netip.AddrFrom4 (inline)
+     0.03s  0.97% 82.85%      0.12s  3.88%  runtime.mallocgcSmallNoscan
+     0.03s  0.97% 83.82%      0.03s  0.97%  runtime.nextFreeFast (inline)
+     0.02s  0.65% 84.47%      0.02s  0.65%  bytes.TrimSpace
+     0.02s  0.65% 85.11%      0.18s  5.83%  github.com/IvanLobanok/graphstream/internal/event.(*Names).Intern
+     0.02s  0.65% 85.76%      0.02s  0.65%  runtime.(*spanInlineMarkBits).init
+     0.02s  0.65% 86.41%      0.02s  0.65%  runtime.(*spanSet).pop
+     0.02s  0.65% 87.06%      0.03s  0.97%  runtime.(*spanSet).push
+     0.02s  0.65% 87.70%      0.02s  0.65%  runtime.futex
+     0.02s  0.65% 88.35%      0.16s  5.18%  runtime.mallocgc
+     0.02s  0.65% 89.00%      0.14s  4.53%  runtime.mapaccess2_faststr
+     0.02s  0.65% 89.64%      0.02s  0.65%  runtime.procyieldAsm
+     0.02s  0.65% 90.29%      0.02s  0.65%  runtime.tryDeferToSpanScan
+     0.01s  0.32% 90.61%      0.06s  1.94%  bufio.(*Reader).fill
+     0.01s  0.32% 90.94%      0.03s  0.97%  bytes.(*Reader).Read
+     0.01s  0.32% 91.26%      1.70s 55.02%  encoding/csv.(*Reader).Read
+     0.01s  0.32% 91.59%      1.82s 58.90%  github.com/IvanLobanok/graphstream/internal/parser.(*Reader).read
+     0.01s  0.32% 91.91%      0.12s  3.88%  internal/runtime/maps.(*Map).getWithoutKeySmallFastStr
+     0.01s  0.32% 92.23%      0.16s  5.18%  net/netip.ParseAddr
+     0.01s  0.32% 92.56%      0.15s  4.85%  net/netip.parseIPv4
+     0.01s  0.32% 92.88%      0.02s  0.65%  runtime.(*consistentHeapStats).acquire
+     0.01s  0.32% 93.20%      0.02s  0.65%  runtime.(*mheap).freeSpanLocked
+     0.01s  0.32% 93.53%      0.02s  0.65%  runtime.pcvalue
+     0.01s  0.32% 93.85%      0.02s  0.65%  runtime.scanblock
+     0.01s  0.32% 94.17%      0.13s  4.21%  runtime.slicebytetostring
+         0     0% 94.17%      0.03s  0.97%  bufio.NewReader (inline)
+         0     0% 94.17%      0.03s  0.97%  bufio.NewReaderSize (inline)
+         0     0% 94.17%      0.13s  4.21%  encoding/csv.(*Reader).readLine
+         0     0% 94.17%      0.02s  0.65%  gcWriteBarrier
+         0     0% 94.17%      2.90s 93.85%  github.com/IvanLobanok/graphstream/internal/parser.BenchmarkParser
+         0     0% 94.17%      0.07s  2.27%  github.com/IvanLobanok/graphstream/internal/parser.New
+         0     0% 94.17%      0.06s  1.94%  runtime.(*mcache).nextFree
+         0     0% 94.17%      0.06s  1.94%  runtime.(*mcache).refill
+         0     0% 94.17%      0.03s  0.97%  runtime.(*mcentral).cacheSpan
+         0     0% 94.17%      0.02s  0.65%  runtime.(*mcentral).grow
+         0     0% 94.17%      0.03s  0.97%  runtime.(*mcentral).uncacheSpan
+         0     0% 94.17%      0.02s  0.65%  runtime.(*mheap).freeSpan (inline)
+         0     0% 94.17%      0.02s  0.65%  runtime.(*mspan).initHeapBits
+         0     0% 94.17%      0.02s  0.65%  runtime.(*mspan).initInlineMarkBits (inline)
+         0     0% 94.17%      0.05s  1.62%  runtime.(*sweepLocked).sweep
+         0     0% 94.17%      0.02s  0.65%  runtime.(*sweepLocked).sweep.(*mheap).freeSpan.func2
+         0     0% 94.17%      0.02s  0.65%  runtime.(*unwinder).next
+         0     0% 94.17%      0.02s  0.65%  runtime.(*unwinder).resolveInternal
+         0     0% 94.17%      0.06s  1.94%  runtime.bgsweep
+         0     0% 94.17%      0.02s  0.65%  runtime.callers
+         0     0% 94.17%      0.02s  0.65%  runtime.callers.func1
+         0     0% 94.17%      0.02s  0.65%  runtime.findRunnable
+         0     0% 94.17%      0.02s  0.65%  runtime.funcspdelta (inline)
+         0     0% 94.17%      0.07s  2.27%  runtime.gcBgMarkWorker
+         0     0% 94.17%      0.05s  1.62%  runtime.gcBgMarkWorker.func2
+         0     0% 94.17%      0.05s  1.62%  runtime.gcDrain
+         0     0% 94.17%      0.04s  1.29%  runtime.gcDrainMarkWorkerDedicated (inline)
+         0     0% 94.17%      0.02s  0.65%  runtime.gcMarkDone
+         0     0% 94.17%      0.03s  0.97%  runtime.gopreempt_m (inline)
+         0     0% 94.17%      0.03s  0.97%  runtime.goschedImpl
+         0     0% 94.17%      0.02s  0.65%  runtime.lock (inline)
+         0     0% 94.17%      0.02s  0.65%  runtime.lock2
+         0     0% 94.17%      0.02s  0.65%  runtime.lockWithRank (inline)
+         0     0% 94.17%      0.02s  0.65%  runtime.mProf_Malloc
+         0     0% 94.17%      0.03s  0.97%  runtime.makeslice
+         0     0% 94.17%      0.02s  0.65%  runtime.mallocgcSmallScanNoHeader
+         0     0% 94.17%      0.02s  0.65%  runtime.mapassign_faststr
+         0     0% 94.17%      0.03s  0.97%  runtime.markroot
+         0     0% 94.17%      0.02s  0.65%  runtime.markrootBlock
+         0     0% 94.17%      0.02s  0.65%  runtime.mcall
+         0     0% 94.17%      0.03s  0.97%  runtime.morestack
+         0     0% 94.17%      0.03s  0.97%  runtime.newstack
+         0     0% 94.17%      0.02s  0.65%  runtime.park_m
+         0     0% 94.17%      0.02s  0.65%  runtime.procyield (inline)
+         0     0% 94.17%      0.02s  0.65%  runtime.profilealloc
+         0     0% 94.17%      0.03s  0.97%  runtime.schedule
+         0     0% 94.17%      0.06s  1.94%  runtime.sweepone
+         0     0% 94.17%      0.13s  4.21%  runtime.systemstack
+         0     0% 94.17%      0.02s  0.65%  runtime.tracebackPCs
+         0     0% 94.17%      0.02s  0.65%  runtime.wakep
+         0     0% 94.17%      0.02s  0.65%  runtime.wbBufFlush
+         0     0% 94.17%      0.02s  0.65%  runtime.wbBufFlush.func1
+         0     0% 94.17%      0.02s  0.65%  runtime.wbBufFlush1
+         0     0% 94.17%      0.02s  0.65%  strings.(*Reader).Read
+         0     0% 94.17%      2.90s 93.85%  testing.(*B).launch
+         0     0% 94.17%      2.90s 93.85%  testing.(*B).runN
+File: gs-parser.test
+Build ID: d230905dd0978ba49ecaa5a30f72cc660dcb347e
+Type: alloc_space
+Time: 2026-12-04 23:37:03 +03
+Showing nodes accounting for 163.52MB, 98.77% of 165.55MB total
+Dropped 19 nodes (cum <= 0.83MB)
+      flat  flat%   sum%        cum   cum%
+   97.51MB 58.90% 58.90%    97.51MB 58.90%  encoding/csv.(*Reader).readRecord
+   46.18MB 27.89% 86.79%    46.18MB 27.89%  bufio.NewReaderSize (inline)
+   11.51MB  6.95% 93.74%    72.69MB 43.91%  github.com/IvanLobanok/graphstream/internal/parser.New
+    2.50MB  1.51% 95.25%     2.50MB  1.51%  strings.genSplit
+       2MB  1.21% 96.46%        2MB  1.21%  github.com/IvanLobanok/graphstream/internal/event.(*Names).Intern
+    1.50MB  0.91% 97.37%    22.58MB 13.64%  encoding/csv.NewReader (inline)
+    1.17MB  0.71% 98.07%     1.70MB  1.03%  compress/flate.(*compressor).init
+    1.16MB   0.7% 98.77%     1.16MB   0.7%  runtime/pprof.StartCPUProfile
+         0     0% 98.77%    46.18MB 27.89%  bufio.NewReader (inline)
+         0     0% 98.77%     1.70MB  1.03%  compress/flate.NewWriter (inline)
+         0     0% 98.77%     1.70MB  1.03%  compress/gzip.(*Writer).Write
+         0     0% 98.77%    97.51MB 58.90%  encoding/csv.(*Reader).Read
+         0     0% 98.77%    88.51MB 53.46%  github.com/IvanLobanok/graphstream/internal/parser.(*Reader).Next
+         0     0% 98.77%        2MB  1.21%  github.com/IvanLobanok/graphstream/internal/parser.(*Reader).decode
+         0     0% 98.77%    97.51MB 58.90%  github.com/IvanLobanok/graphstream/internal/parser.(*Reader).read
+         0     0% 98.77%   161.19MB 97.37%  github.com/IvanLobanok/graphstream/internal/parser.BenchmarkParser
+         0     0% 98.77%     1.66MB  1.00%  main.main
+         0     0% 98.77%     1.66MB  1.00%  runtime.main
+         0     0% 98.77%     1.70MB  1.03%  runtime/pprof.(*profileBuilder).appendLocsForStack
+         0     0% 98.77%     1.70MB  1.03%  runtime/pprof.(*profileBuilder).build
+         0     0% 98.77%     1.70MB  1.03%  runtime/pprof.(*profileBuilder).emitLocation
+         0     0% 98.77%     1.70MB  1.03%  runtime/pprof.(*profileBuilder).flush
+         0     0% 98.77%     2.20MB  1.33%  runtime/pprof.profileWriter
+         0     0% 98.77%     2.50MB  1.51%  strings.Split (inline)
+         0     0% 98.77%   161.19MB 97.37%  testing.(*B).launch
+         0     0% 98.77%   161.19MB 97.37%  testing.(*B).runN
+         0     0% 98.77%     1.66MB  1.00%  testing.(*M).Run
+         0     0% 98.77%     1.66MB  1.00%  testing.(*M).before
+         0     0% 98.77%     1.16MB   0.7%  testing/internal/testdeps.TestDeps.StartCPUProfile

@@ -1,0 +1,2 @@
+methods: [stat, rules, hst, xgboost, graphsage]
+seed: 17

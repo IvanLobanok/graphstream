@@ -1,0 +1,15 @@
+goos: linux
+goarch: amd64
+pkg: github.com/IvanLobanok/graphstream/internal/parser
+cpu: 13th Gen Intel(R) Core(TM) i5-13420H
+         │ results/bench/parser_base.txt │ results/bench/parser_readslice.txt  │ results/bench/parser_final.txt │
+         │            sec/op             │    sec/op     vs base               │    sec/op      vs base         │
+Parser-4                    459.7µ ± 16%   666.0µ ± 48%  +44.87% (p=0.050 n=8)    401.4µ ± 25%  ~ (p=0.105 n=8)
+
+         │ results/bench/parser_base.txt │ results/bench/parser_readslice.txt  │   results/bench/parser_final.txt    │
+         │             B/op              │     B/op      vs base               │     B/op      vs base               │
+Parser-4                    48.81Ki ± 0%   28.69Ki ± 0%  -41.21% (p=0.000 n=8)   28.71Ki ± 0%  -41.18% (p=0.000 n=8)
+
+         │ results/bench/parser_base.txt │ results/bench/parser_readslice.txt │  results/bench/parser_final.txt   │
+         │           allocs/op           │  allocs/op   vs base               │ allocs/op   vs base               │
+Parser-4                      554.0 ± 0%    297.0 ± 0%  -46.39% (p=0.000 n=8)   298.0 ± 0%  -46.21% (p=0.000 n=8)

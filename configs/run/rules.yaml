@@ -1,0 +1,7 @@
+input: data/processed/flows_clean.csv
+manifest: configs/splits/within_day_chrono.json
+out: results/stage3/rules
+detector: rules
+window_ms: 60000
+step_ms: 30000
+export_features: false
