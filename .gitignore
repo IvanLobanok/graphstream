@@ -11,6 +11,8 @@ results/synthetic/
 *.ubj
 docs/thesis/build/
 /results/stage2/graphstream
+/results/stage2/synthetic_features.csv
+/results/stage2/cicids2017_features.csv
 /results/stage3/graphstream
 /results/stage3/*/features.csv
 /results/stage7/**/features.csv
